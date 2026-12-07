@@ -238,3 +238,10 @@ Everything was built using only the core <br>
 framework—no third-party modules were used. <br>
 Below is a demonstration of the new features: <br>
 👇🏽👇🏽👇🏽👇🏽👇🏽👇🏽👇🏽👇🏽👇🏽👇🏽👇🏽 <br>
+<br>
+<img src="/PRESENT ИП/Личный кабинет по работе с документами/1.jpg" alt="TLP">
+<img src="/PRESENT ИП/Личный кабинет по работе с документами/2.jpg" alt="TLP">
+<br>
+There is now a full-fledged personal  <br>
+account area here for working with documents. <br>
+
