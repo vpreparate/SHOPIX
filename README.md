@@ -218,3 +218,20 @@ graphical interface. Everything is easily <br>
 customizable to your own taste! 😋 <br>
 <img src="/PRESENT-ORIGINAL/photo_21_2026-10-23_02-38-34.jpg" alt="TLP">
 <img src="/PRESENT-ORIGINAL/photo_22_2026-10-23_02-38-34.jpg" alt="TLP">
+
+Disclaimer regarding the second version: <br>
+Everything shown and described <br>
+applies to both versions. 👄 <br>
+It has been verified through both <br>
+automated code tests and manual testing. 🫶 <br>
+While one can never be 100% certain of anything, <br>
+this modification—priced at 50,000 rubles—is a steal 💴 <br>
+for a ready-to-use business solution, <br>
+or even as a solid foundation for <br>
+future customizations. 🍔 <br>
+It’s not just a basic framework, but a full-fledged CMS, <br>
+stripped of unnecessary built-in Django modules. <br>
+Everything was built using only the core <br>
+framework—no third-party modules were used. <br>
+Below is a demonstration of the new features: <br>
+👇🏽👇🏽👇🏽👇🏽👇🏽👇🏽👇🏽👇🏽👇🏽👇🏽👇🏽 <br>
