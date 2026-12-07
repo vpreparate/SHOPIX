@@ -285,3 +285,16 @@ several new color themes  <br>
 <img src="/PRESENT ИП/документы/3.jpg" alt="TLP">
 Documents can be printed from a browser,  <br>
 and they can also be created in office formats.  <br>
+<img src="/PRESENT ИП/куки/2.jpg" alt="TLP">
+<img src="/PRESENT ИП/куки/3.jpg" alt="TLP">
+<img src="/PRESENT ИП/куки/4.jpg" alt="TLP">
+<img src="/PRESENT ИП/куки/5.jpg" alt="TLP">
+<img src="/PRESENT ИП/куки/6.jpg" alt="TLP">
+<img src="/PRESENT ИП/куки/7.jpg" alt="TLP">
+The creation, acceptance, rejection, <br>
+or withdrawal of consent for cookies affects <br>
+how the website functions—specifically, <br>
+it determines whether analytics scripts, <br>
+metrics, or counters are loaded or removed. <br>
+The latter case demonstrates how an analytics script <br>
+is triggered only after cookies have been accepted. <br>
