@@ -4,9 +4,12 @@ CMS SHOPIX Private Open Source
 Make easy money by building online stores using pure,<br> 
 open-source Django—without having to worry<br> 
 about you or your clients getting into any trouble. <br>
-
-
-
+<br>
+<br>
+Official Tekegram Channel https://t.ne/SHOPIX_CMS or <br>
+@SHOPIX_CMS <br>
+<br>
+<br>
 Disclaimer 🦠: <br>
 Only a minor bug 🐞 <br>
 related to the HTTPS protocol 🔑 <br>
