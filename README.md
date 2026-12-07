@@ -244,4 +244,10 @@ Below is a demonstration of the new features: <br>
 <br>
 There is now a full-fledged personal  <br>
 account area here for working with documents. <br>
-
+<img src="/PRESENT ИП/куки/1.jpg" alt="TLP">
+Cookies and data must be analyzed  <br>
+through metrics and their configuration... <br>
+There must be a well-defined process  <br>
+for opting out and withdrawing consent,  <br> 
+as required by law—this is a mandatory requirement. <br>
+Additionally, there are three types of these pop-up banners. <br>
