@@ -273,4 +273,15 @@ Payment, delivery, and sales terms: <br>
 Additionally, the product information displayed below <br>
 the product card is presented in a neat, <br>
 organized layout, offering three different display variations. <br>
-
+<img src="/PRESENT ИП/сведения о товаре/2.jpg" alt="TLP">
+<img src="/PRESENT ИП/сведения о товаре/3.jpg" alt="TLP">
+here’s a neat little panel at the bottom <br>
+<img src="/PRESENT ИП/шрифты/1.jpg" alt="TLP">
+demonstration of font replacement  <br>
+<img src="/PRESENT ИП/темы/1.jpg" alt="TLP">
+several new color themes  <br>
+<img src="/PRESENT ИП/документы/1.jpg" alt="TLP">
+<img src="/PRESENT ИП/документы/2.jpg" alt="TLP">
+<img src="/PRESENT ИП/документы/3.jpg" alt="TLP">
+Documents can be printed from a browser,  <br>
+and they can also be created in office formats.  <br>
