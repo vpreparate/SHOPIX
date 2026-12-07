@@ -298,3 +298,64 @@ it determines whether analytics scripts, <br>
 metrics, or counters are loaded or removed. <br>
 The latter case demonstrates how an analytics script <br>
 is triggered only after cookies have been accepted. <br>
+<img src="/PRESENT ИП/положения/3.jpg" alt="TLP">
+<img src="/PRESENT ИП/положения/4.jpg" alt="TLP">
+<img src="/PRESENT ИП/положения/5.jpg" alt="TLP">
+<img src="/PRESENT ИП/положения/6.jpg" alt="TLP">
+The provisions are populated by filling out forms, <br>
+which then integrate the provided data into <br>
+templates—templates that can also be modified. <br>
+<img src="/PRESENT ИП/туториал по изменению положений/1.jpg" alt="TLP">
+everything changes <br>
+but you need to know the order <br>
+<img src="/PRESENT ИП/туториал по изменению положений/2.jpg" alt="TLP">
+<img src="/PRESENT ИП/туториал по изменению положений/3.jpg" alt="TLP">
+<img src="/PRESENT ИП/туториал по изменению положений/4.jpg" alt="TLP">
+<img src="/PRESENT ИП/туториал по изменению положений/5.jpg" alt="TLP">
+<img src="/PRESENT ИП/туториал по изменению положений/6.jpg" alt="TLP">
+1. Prepare a new set <br>
+2. Prepare 6 documents <br>
+3. Edit the draft <br>
+4. Fill in <br>
+5. Save <br>
+6. Check the "verified" checkbox and publish <br>
+<img src="/PRESENT ИП/Внутренние документы и отчёты/1.png" alt="TLP">
+<img src="/PRESENT ИП/Внутренние документы и отчёты/2.png" alt="TLP">
+<img src="/PRESENT ИП/Внутренние документы и отчёты/3.png" alt="TLP">
+<img src="/PRESENT ИП/Внутренние документы и отчёты/4.png" alt="TLP">
+<img src="/PRESENT ИП/Внутренние документы и отчёты/5.png" alt="TLP">
+<img src="/PRESENT ИП/Внутренние документы и отчёты/6.png" alt="TLP">
+<img src="/PRESENT ИП/Внутренние документы и отчёты/7.png" alt="TLP">
+Internal documents and reports  <br>
+<img src="/PRESENT ИП/настройка кук и SEO/1.jpg" alt="TLP">
+<img src="/PRESENT ИП/настройка кук и SEO/2.jpg" alt="TLP">
+<img src="/PRESENT ИП/настройка кук и SEO/3.jpg" alt="TLP">
+<img src="/PRESENT ИП/настройка кук и SEO/4.jpg" alt="TLP">
+setting up cookies and SEO  <br>
+<img src="/PRESENT ИП/учёт успешных заявок/1.jpg" alt="TLP">
+<img src="/PRESENT ИП/учёт успешных заявок/2.png" alt="TLP">
+<img src="/PRESENT ИП/учёт успешных заявок/3.png" alt="TLP">
+Now, successful applications  <br>
+are added to the internal record.  <br>
+ <br>
+ <br>
+And in addition to all the features already described,  <br>
+there are some extra cosmetic touches💄  <br>
+New themes:  <br> 
+Graphite Journal  <br>
+Cobalt Terminal  <br>
+Copper Atelier  <br>
+Mint Laboratory  <br>
+Ocean Breeze  <br>
+Sand Dunes  <br>
+Sakura  <br>
+Northern Aurora  <br>
+Terracotta Studio  <br>
+Violet Orbit  <br>
+Animations and effects:  <br>
+Aurora (main background)  <br>
+Spotlight (card highlighting that follows the cursor)  <br>
+Smooth photo zoom-in on hover  <br>
+💋💋💋💋💋💋💋💋💋💋💋💋💋💋  <br>
+And now you can also upload your own fonts  <br>
+and cache them on the server  <br>
