@@ -7,11 +7,47 @@ about you or your clients getting into any trouble. <br>
 
 
 
-
-
-
-
-
+Disclaimer 🦠: <br>
+Only a minor bug 🐞 <br>
+related to the HTTPS protocol 🔑 <br>
+has been noted. <br>
+Everything below is a <br>
+functional demonstration <br>
+of how easily the site’s appearance can be customized <br>
+and its content updated. <br>
+👹👹👹👹👹👹👹👹👹👹👹 <br>
+To reiterate, you can <br>
+use this as an <br>
+ideal framework <br>
+built on pure Django, <br>
+allowing you to add <br>
+whatever features you like. <br>
+At 5,000 rubles, <br>
+it’s practically free <br>
+for anyone running a business. <br>
+👹👹👹👹👹👹👹👹👹👹 <br>
+I do not offer <br>
+professional development services; <br>
+I wrote this code <br>
+exclusively for people close to me 💋 <br>
+for my own enjoyment 👑 <br>
+over a very long <br>
+period of time. 👀 <br>
+— Timelines, project plans, <br>
+deadlines, and the <br>
+headaches (or lowballing of my time) <br>
+that come with them <br>
+are of no interest to me. 👽 <br>
+You are purchasing the source code <br>
+along with scripts to set up the site— <br>
+which is why it’s affordable <br>
+and a win-win for everyone. <br>
+💼💼💼💼💼💼💼💼💼💼💼💼
+Using AI, or by hiring contractors <br>
+who work in a similar fashion, <br>
+you can add anything you’d like. <br>
+Thanks for understanding, and good luck... <br>
+Below is a brief demonstration of what it can do. 👇👇👇👇👇 <br>
 <img src="/PRESENT-ORIGINAL/photo_1_2026-10-23_02-38-34.jpg" alt="TLP">
 <img src="/PRESENT-ORIGINAL/photo_2_2026-10-23_02-38-34.jpg" alt="TLP">
 <img src="/PRESENT-ORIGINAL/photo_3_2026-10-23_02-38-34.jpg" alt="TLP">
@@ -32,5 +68,153 @@ about you or your clients getting into any trouble. <br>
 <img src="/PRESENT-ORIGINAL/photo_18_2026-10-23_02-38-34.jpg" alt="TLP">
 <img src="/PRESENT-ORIGINAL/photo_19_2026-10-23_02-38-34.jpg" alt="TLP">
 <img src="/PRESENT-ORIGINAL/photo_20_2026-10-23_02-38-34.jpg" alt="TLP">
+
+Features of the initial version <br>
+for 5,000 rubles 🪙: <br>
+Site settings ⚙️: <br>
+Name, slogan, currency 🫶 <br>
+Logo (GIFs supported) <br>
+Favicon (image format) <br>
+— the icon displayed in search results or on a browser tab <br>
+Background image for the main menu <br>
+— the backdrop for your shop’s name and slogan <br>
+Option to provide contact details: <br>
+Phone number, email, address, business hours <br>
+And social media links 🕸 <br>
+Telegram, Instagram, WhatsApp, VK <br>
+"About Us" page editing + <br>
+Customizable page title <br>
+(defaults to "Terms of Service") <br>
+"Terms of Service" page text + <br>
+Footer text. <br>
+Default SEO title + <br>
+Default SEO description <br>
+— ​​how your site appears in search results + <br>
+Ability to insert custom code snippets <br>
+for verification, analytics, or other purposes <br>
+And the option to take the site offline for maintenance <br>
+with a custom message of your choice. <br>
+🛹🛹🛹🛹🛹🛹🛹🛹🛹🛹🛹🛹🛹🛹 <br>
+Just a reminder 😉 <br>
+that everything described here 📃 <br>
+— both above ☝🏽 and below 👇🏽 — <br>
+is handled fully automatically, <br>
+without requiring any manual editing of the website's code. <br>
+🛹🛹🛹🛹🛹🛹🛹🛹🛹🛹🛹🛹🛹🛹 <br>
+Adding a product 👾: <br>
+Choose the product type: <br>
+Standard (supports wholesale offers) <br>
+Product with variants (e.g., 5 ml, 25 ml, 50 ml), <br>
+with a unique price for each variant <br>
+Digital (not thoroughly tested; <br>
+a legacy feature from older versions) <br>
+Create product categories <br>
+(subcategories are also supported) <br>
+Everything is intuitively organized above <br>
+the product catalog, complete with images <br> 
+(which are automatically compressed <br>
+to ensure the site runs smoothly) <br>
+You can also preserve existing <br>
+SEO structures—for example, <br>
+if you previously had products at a path like <br>
+shop.yo/PRODUCT/HOME/PRIZE.html <br>
+(a two-level category tree), <br>
+you can maintain this by recreating those categories <br>
+Add a description, photos, a full description, plus <br>
+a product gallery (allowing for multiple images per item) <br>
+Set the price and stock level, including an "original" (old) price <br>
+— used to calculate discounts <br>
+If no stock level is specified, <br>
+it will display "made to order" <br>
+Choose whether to show the product on the site <br>
+and whether to include it in the <br>
+"Recommendations" section <br>
+Configure wholesale pricing— <br>
+for instance, if a customer buys 10 or more units, <br>
+the price drops by 1,000 rubles per item, <br>
+with the potential savings displayed directly on the product card <br>
+🙊🙊🙊🙊🙊🙊🙊🙊🙊🙊🙊🙊🙊 <br>
+Configuring the order/inquiry form 🎇: <br>
+Toggle the order-acceptance mode on or off; <br>
+if disabled, <br>
+you can provide a custom message explaining why <br>
+within the form itself. Welcome text on the application page <br>
++ Informational message <br>
+Submit button text + <br>
+Checkbox for consent to the <br>
+processing of personal data <br>
+Heading after submission + <br>
+Message after submission 🫡 <br>
+Spam protection: <br>
+Anti-spam: minimum time (in seconds) to complete the form <br>
+Max. number of applications per IP address per hour <br>
+Max. number of applications per person per day <br>
+Duplicate protection window (in minutes) <br>
+Max. links within the text <br>
+auto-blocking after N spam submissions <br>
+customizable fields for inquiry forms: <br>
+configured via a table with columns for: <br>
+Order, Field Name, <br>
+Field Type, Field Role, <br>
+Required Status, <br>
+Placeholder/Hint text <br>
+for example, a default required field: <br>
+"Your Name" (string type, client's name) <br>
+with a placeholder: <br>
+"How should we address you?" <br>
+🎙🎙🎙🎙🎙🎙🎙🎙🎙🎙 <br>
+Inquiry management interface: <br>
+we can see all the data submitted by the user, <br>
+including what they intended to purchase; <br>
+the user can see whether we’ve begun processing their request, <br>
+rejected it, or what our response was— <br>
+allowing them to track the status of their inquiry. <br>
+The user provides their contact details, <br>
+and a manager—upon receiving the request— <br>
+reaches out via the provided contact information. <br>
+🎲🎲🎲🎲🎲🎲🎲🎲🎲🎲🎲🎲🎲 <br>
+9 Website Themes: <br>
+Clean Minimalism <br>
+Classic <br>
+Luxury <br>
+Neon <br>
+Night <br>
+Nature <br>
+Tech-inspired <br>
+Floral <br>
+Vibrant & Cheerful <br>
+❤️❤️❤️❤️❤️ <br>
+Each theme includes specific settings <br>
+and 6 distinct "personalities" (styles) + <br>
+3 types of product card layouts: <br>
+- Classic: photo on top, text below <br>
+- Poster: text overlaid on the photo <br>
+- List: photo on the left, text on the right <br>
+Choose which animations and effects to enable: <br>
+Smooth fade-in for blocks <br>
+Ripple effect upon button clicks 🌊 <br>
+3D tilt for cards (following the cursor) <br>
+Light spot following the cursor <br>
+Floating background particles <br>
+Parallax effect on the main screen <br>
+Neon grid background <br>
+❤️❤️❤️❤️ <br>
+Full customization of the <br>
+website’s color palette <br>
+using intuitive color sliders <br>
+❤️❤️❤️❤️❤️ <br>
+Fonts and form styles are applied <br>
+via an additional, free <br>
+HTML guide that includes <br>
+nearly all fonts available from Google Fonts apis <br>
+❤️❤️❤️❤️❤️ <br>
+You can also apply your own <br>
+custom CSS styles <br>
+(though you’ll need to know <br>
+what that entails) <br>
+by modifying the markup— <br>
+all within the same user-friendly <br>
+graphical interface. Everything is easily <br>
+customizable to your own taste! 😋 <br>
 <img src="/PRESENT-ORIGINAL/photo_21_2026-10-23_02-38-34.jpg" alt="TLP">
 <img src="/PRESENT-ORIGINAL/photo_22_2026-10-23_02-38-34.jpg" alt="TLP">
