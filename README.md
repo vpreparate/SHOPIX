@@ -251,3 +251,26 @@ There must be a well-defined process  <br>
 for opting out and withdrawing consent,  <br> 
 as required by law—this is a mandatory requirement. <br>
 Additionally, there are three types of these pop-up banners. <br>
+<img src="/PRESENT ИП/положения/1.jpg" alt="TLP">
+<img src="/PRESENT ИП/положения/2.jpg" alt="TLP">
+All settings are clickable and can be configured via documents. <br>
+<img src="/PRESENT ИП/сведения о товаре/1.jpg" alt="TLP">
+Now, when adding a product, <br>
+a new section appears: "Information for the Buyer," <br>
+containing the following fields: <br>
+Key consumer features: <br>
+Manufacturer and their address: <br>
+Importer / authorized representative and their address: <br>
+Country of manufacture: <br>
+Warranty and terms: <br>
+Service life: <br>
+Shelf life / storage period: <br>
+Safe usage guidelines and restrictions: <br>
+Payment, delivery, and sales terms: <br>
++ a checkbox <br>
+"Subject to mandatory conformity assessment" <br>
+(with a link to the certificate or declaration in the official registry). <br>
+Additionally, the product information displayed below <br>
+the product card is presented in a neat, <br>
+organized layout, offering three different display variations. <br>
+
