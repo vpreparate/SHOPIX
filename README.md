@@ -6,7 +6,7 @@ open-source Django—without having to worry<br>
 about you or your clients getting into any trouble. <br>
 <br>
 <br>
-Official Tekegram Channel https://t.ne/SHOPIX_CMS or <br>
+Official Telegram Channel https://t.me/SHOPIX_CMS or <br>
 @SHOPIX_CMS <br>
 <br>
 <br>
